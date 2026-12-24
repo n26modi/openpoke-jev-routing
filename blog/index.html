@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fixing OpenPoke's execution agent overload — Nishant Modi</title>
-  <meta name="description" content="How a System 1 / System 2 pipeline using TypeSafe's Jev cuts OpenPoke's visible agent roster from 25 to 5 per turn while raising routing accuracy from 69% to 92%.">
+  <meta name="description" content="How a System 1 / System 2 pipeline using TypeSafe's Jev cuts OpenPoke's visible agent roster from 25 to about 5 per turn, while keeping the right agent in the list for 8 of 9 follow-up cases.">
 
   <style>
     /* ------------------------------------------------------------------
@@ -399,7 +399,10 @@
   <div class="wrap hero">
     <h1>Fixing OpenPoke's execution agent overload.</h1>
     <p class="dek">
-      After two weeks of use, OpenPoke's Interaction Agent sees every one of its hundreds of execution agents on every single message. Here's how a System&nbsp;1 / System&nbsp;2 pipeline using TypeSafe's Jev cuts that to five, while lifting routing accuracy from 69% to 92%.
+      After two weeks of use, OpenPoke's Interaction Agent sees every one of its hundreds of execution agents on every single message. Here's how a System&nbsp;1 / System&nbsp;2 pipeline using TypeSafe's Jev cuts that to five, while keeping the right agent in the list for 8 of 9 follow-up cases.
+    </p>
+    <p class="dek" style="font-size: 0.85em;">
+      <strong>Update:</strong> an earlier version of this post reported routing accuracy going from 69% to 92%. That number added spawn and chat cases that baseline fails by design, and Sonnet never ran in the eval, so it overstated the result. The accuracy numbers below use that old framing. The corrected write-up is <a href="https://nishantmodi.me/posts/openpoke-jev-routing.html">System 1 retrieval for OpenPoke</a>.
     </p>
     <div class="byline">
       <span>Nishant Modi</span>
